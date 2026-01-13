@@ -1,0 +1,1449 @@
+{
+  "area": "Conocimientos Generales",
+  "bloque": 2,
+  "preguntas": [
+  {
+    "id": 1,
+    "categoria": "Física",
+    "pregunta": "Un cuerpo se desplaza en línea recta recorriendo distancias iguales en intervalos de tiempo iguales. ¿Qué característica define este tipo de movimiento?",
+    "opciones": ["Aceleración constante", "Velocidad variable", "Velocidad constante", "Trayectoria circular"],
+    "respuesta_correcta": "Velocidad constante",
+    "sustento": "En el movimiento rectilíneo uniforme (MRU), la velocidad permanece constante en magnitud y dirección, lo que implica una aceleración nula."
+  },
+  {
+    "id": 2,
+    "categoria": "Física",
+    "pregunta": "¿Qué expresa correctamente el concepto de aceleración en la descripción del movimiento?",
+    "opciones": ["La distancia total recorrida", "La variación de la velocidad respecto al tiempo", "La rapidez máxima alcanzada", "El tiempo total de desplazamiento"],
+    "respuesta_correcta": "La variación de la velocidad respecto al tiempo",
+    "sustento": "La aceleración es una magnitud vectorial que mide cómo cambia la velocidad (magnitud o dirección) en un intervalo temporal determinado."
+  },
+  {
+    "id": 3,
+    "categoria": "Física",
+    "pregunta": "Un objeto cae verticalmente bajo la acción exclusiva de la gravedad (despreciando el aire). ¿Qué tipo de movimiento describe?",
+    "opciones": ["Movimiento uniforme", "Caída libre", "Movimiento parabólico", "Movimiento circular"],
+    "respuesta_correcta": "Caída libre",
+    "sustento": "La caída libre es un movimiento uniformemente acelerado donde la única aceleración actuante es la de la gravedad ($g \\approx 9.8 \\text{ m/s}^2$)."
+  },
+  {
+    "id": 4,
+    "categoria": "Física",
+    "pregunta": "Según la Primera Ley de Newton, ¿qué sucede con un cuerpo si la fuerza neta sobre él es cero?",
+    "opciones": ["Se detiene inmediatamente", "Aumenta su velocidad", "Mantiene su estado de reposo o movimiento uniforme", "Cambia de dirección"],
+    "respuesta_correcta": "Mantiene su estado de reposo o movimiento uniforme",
+    "sustento": "La ley de la inercia establece que un cuerpo permanece en su estado actual a menos que una fuerza externa no nula actúe sobre él."
+  },
+  {
+    "id": 5,
+    "categoria": "Física",
+    "pregunta": "¿Cuál es la relación fundamental expresada en la Segunda Ley de Newton?",
+    "opciones": ["Fuerza = Masa / Aceleración", "Fuerza = Masa × Aceleración", "Energía = Masa × Gravedad", "Trabajo = Fuerza × Distancia"],
+    "respuesta_correcta": "Fuerza = Masa × Aceleración",
+    "sustento": "La aceleración de un objeto es directamente proporcional a la fuerza neta e inversamente proporcional a su masa ($F = m \\cdot a$)."
+  },
+  {
+    "id": 6,
+    "categoria": "Física",
+    "pregunta": "En el contexto de la Tercera Ley de Newton, si un cuerpo ejerce una fuerza sobre otro, ¿qué recibe el primero?",
+    "opciones": ["Una fuerza de igual magnitud y sentido", "Una fuerza de mayor magnitud", "Una fuerza de igual magnitud y sentido opuesto", "Ninguna fuerza"],
+    "respuesta_correcta": "Una fuerza de igual magnitud y sentido opuesto",
+    "sustento": "Es el principio de acción y reacción: las fuerzas siempre ocurren en pares iguales y opuestos sobre cuerpos diferentes."
+  },
+  {
+    "id": 7,
+    "categoria": "Física",
+    "pregunta": "¿Cómo se define la energía cinética en mecánica clásica?",
+    "opciones": ["Energía almacenada por la altura", "Energía asociada al movimiento de un cuerpo", "Energía interna de las moléculas", "Energía debida a la deformación elástica"],
+    "respuesta_correcta": "Energía asociada al movimiento de un cuerpo",
+    "sustento": "La energía cinética depende de la masa y del cuadrado de la velocidad del objeto ($E_k = \\frac{1}{2}mv^2$)."
+  },
+  {
+    "id": 8,
+    "categoria": "Física",
+    "pregunta": "¿De qué depende principalmente la energía potencial gravitatoria de un objeto cerca de la superficie terrestre?",
+    "opciones": ["De su velocidad", "De su masa y altura", "De su temperatura", "De su forma geométrica"],
+    "respuesta_correcta": "De su masa y altura",
+    "sustento": "Se calcula como el producto de la masa, la gravedad y la altura respecto a un nivel de referencia ($E_p = mgh$)."
+  },
+  {
+    "id": 9,
+    "categoria": "Física",
+    "pregunta": "¿Qué establece el principio de conservación de la energía mecánica en un sistema sin fricción?",
+    "opciones": ["La energía total aumenta", "La energía se destruye con el tiempo", "La suma de energía cinética y potencial permanece constante", "La energía cinética siempre es cero"],
+    "respuesta_correcta": "La suma de energía cinética y potencial permanece constante",
+    "sustento": "En sistemas conservativos, la energía no se crea ni se destruye, solo se transforma entre sus diferentes formas mecánicas."
+  },
+  {
+    "id": 10,
+    "categoria": "Física",
+    "pregunta": "¿Cuál es la diferencia conceptual entre calor y temperatura?",
+    "opciones": ["Son lo mismo", "El calor es energía en tránsito y la temperatura es el estado térmico", "La temperatura es energía total y el calor es el promedio", "El calor se mide en grados y la temperatura en Joules"],
+    "respuesta_correcta": "El calor es energía en tránsito y la temperatura es el estado térmico",
+    "sustento": "El calor fluye debido a una diferencia de temperatura; la temperatura mide la energía cinética promedio de las partículas."
+  },
+  {
+    "id": 11,
+    "categoria": "Física",
+    "pregunta": "¿Qué indica el punto de ebullición de una sustancia?",
+    "opciones": ["La temperatura a la que pasa de sólido a líquido", "La presión máxima de un gas", "La temperatura a la que la fase líquida pasa a fase gaseosa", "El momento en que el hielo se derrite"],
+    "respuesta_correcta": "La temperatura a la que la fase líquida pasa a fase gaseosa",
+    "sustento": "Es el cambio de fase donde la presión de vapor del líquido iguala a la presión atmosférica circundante."
+  },
+  {
+    "id": 12,
+    "categoria": "Física",
+    "pregunta": "En electricidad, ¿qué define a la intensidad de corriente eléctrica?",
+    "opciones": ["La resistencia de un material", "El flujo de carga eléctrica por unidad de tiempo", "La fuerza de atracción entre imanes", "La energía potencial del circuito"],
+    "respuesta_correcta": "El flujo de carga eléctrica por unidad de tiempo",
+    "sustento": "Se mide en Amperios (A) y representa la cantidad de electrones que atraviesan una sección de conductor por segundo."
+  },
+  {
+    "id": 13,
+    "categoria": "Física",
+    "pregunta": "Según la Ley de Ohm, ¿cuál es la relación entre voltaje, corriente y resistencia?",
+    "opciones": ["V = I / R", "V = I × R", "I = V × R", "R = V × I"],
+    "respuesta_correcta": "V = I × R",
+    "sustento": "El voltaje en un conductor es directamente proporcional a la corriente que circula por él e inversamente a su resistencia."
+  },
+  {
+    "id": 14,
+    "categoria": "Física",
+    "pregunta": "¿Qué característica distingue a los materiales conductores de los aislantes?",
+    "opciones": ["Su color", "La facilidad para permitir el flujo de carga", "Su temperatura de fusión", "Su dureza"],
+    "respuesta_correcta": "La facilidad para permitir el flujo de carga",
+    "sustento": "Los conductores tienen electrones libres que se desplazan fácilmente, mientras que en los aislantes los electrones están fuertemente ligados."
+  },
+  {
+    "id": 15,
+    "categoria": "Física",
+    "pregunta": "¿Qué fenómeno describe el cambio de dirección de la luz al pasar de un medio a otro?",
+    "opciones": ["Reflexión", "Refracción", "Difracción", "Interferencia"],
+    "respuesta_correcta": "Refracción",
+    "sustento": "La refracción ocurre debido al cambio en la velocidad de propagación de la luz al cambiar de medio material."
+  },
+  {
+    "id": 16,
+    "categoria": "Física",
+    "pregunta": "En una onda sonora, ¿qué propiedad determina el tono (agudo o grave)?",
+    "opciones": ["La amplitud", "La frecuencia", "La velocidad", "El timbre"],
+    "respuesta_correcta": "La frecuencia",
+    "sustento": "Frecuencias altas producen sonidos agudos; frecuencias bajas producen sonidos graves."
+  },
+  {
+    "id": 17,
+    "categoria": "Física",
+    "pregunta": "¿Cómo se clasifican las ondas sonoras según el medio de propagación?",
+    "opciones": ["Electromagnéticas", "Mecánicas longitudinales", "Mecánicas transversales", "Ondas de radio"],
+    "respuesta_correcta": "Mecánicas longitudinales",
+    "sustento": "El sonido requiere un medio material para propagarse y las partículas vibran en la misma dirección que el desplazamiento de la onda."
+  },
+  {
+    "id": 18,
+    "categoria": "Física",
+    "pregunta": "En óptica, ¿qué tipo de espejo siempre forma imágenes virtuales, derechas y más pequeñas?",
+    "opciones": ["Plano", "Cóncavo", "Convexo", "Parabólico"],
+    "respuesta_correcta": "Convexo",
+    "sustento": "Los espejos convexos divergen los rayos de luz, creando imágenes que parecen estar detrás del espejo."
+  },
+  {
+    "id": 19,
+    "categoria": "Física",
+    "pregunta": "¿Qué magnitud física mide el trabajo realizado por unidad de tiempo?",
+    "opciones": ["Fuerza", "Energía", "Potencia", "Presión"],
+    "respuesta_correcta": "Potencia",
+    "sustento": "La potencia ($P = W / t$) mide la rapidez con la que se transfiere energía o se realiza un trabajo."
+  },
+  {
+    "id": 20,
+    "categoria": "Física",
+    "pregunta": "¿Qué establece el principio de Pascal respecto a los fluidos?",
+    "opciones": ["La presión disminuye con la velocidad", "La presión en un punto depende solo de la densidad", "La presión aplicada se transmite por igual en todas las direcciones", "Los fluidos no tienen peso"],
+    "respuesta_correcta": "La presión aplicada se transmite por igual en todas las direcciones",
+    "sustento": "Es la base de sistemas hidráulicos: una presión externa se distribuye uniformemente en todo el fluido encerrado."
+  },
+  {
+    "id": 21,
+    "categoria": "Matemática",
+    "pregunta": "En una tienda escolar, si el precio de un cuaderno está dado por la expresión 3x + 5, ¿qué representa el número 5?",
+    "opciones": ["La cantidad de cuadernos", "El costo fijo o término constante", "La pendiente de la recta", "El precio variable"],
+    "respuesta_correcta": "El costo fijo o término constante",
+    "sustento": "En álgebra, el término independiente representa un valor que no varía respecto a la variable x."
+  },
+  {
+    "id": 22,
+    "categoria": "Matemática",
+    "pregunta": "En la función lineal y = mx + b, ¿qué indica el valor de la pendiente (m) si es positiva?",
+    "opciones": ["La recta es horizontal", "La función disminuye al aumentar x", "La función aumenta al aumentar x", "La recta pasa por el origen"],
+    "respuesta_correcta": "La función aumenta al aumentar x",
+    "sustento": "Una pendiente positiva indica una relación directa entre las variables; a mayor x, mayor y."
+  },
+  {
+    "id": 23,
+    "categoria": "Matemática",
+    "pregunta": "¿Cuál es el resultado de elevar cualquier número distinto de cero a la potencia cero?",
+    "opciones": ["Cero", "El mismo número", "Uno", "Infinito"],
+    "respuesta_correcta": "Uno",
+    "sustento": "Por definición de las leyes de exponentes, $a^0 = 1$ para todo $a \\neq 0$."
+  },
+  {
+    "id": 24,
+    "categoria": "Matemática",
+    "pregunta": "¿Qué caracteriza a una ecuación de segundo grado (cuadrática)?",
+    "opciones": ["Tiene tres incógnitas", "El mayor exponente de la variable es 2", "La gráfica es una línea recta", "No tiene solución real"],
+    "respuesta_correcta": "El mayor exponente de la variable es 2",
+    "sustento": "Su forma general es $ax^2 + bx + c = 0$ y su representación gráfica es una parábola."
+  },
+  {
+    "id": 25,
+    "categoria": "Matemática",
+    "pregunta": "En geometría, ¿cuánto suma el total de los ángulos internos de cualquier triángulo?",
+    "opciones": ["90°", "180°", "270°", "360°"],
+    "respuesta_correcta": "180°",
+    "sustento": "Es un teorema fundamental de la geometría euclidiana plana."
+  },
+  {
+    "id": 26,
+    "categoria": "Matemática",
+    "pregunta": "¿Qué teorema permite calcular la hipotenusa de un triángulo rectángulo conociendo sus catetos?",
+    "opciones": ["Teorema de Thales", "Teorema de Pitágoras", "Teorema de Euclides", "Teorema del Seno"],
+    "respuesta_correcta": "Teorema de Pitágoras",
+    "sustento": "Establece que $a^2 + b^2 = c^2$, donde $c$ es la hipotenusa."
+  },
+  {
+    "id": 27,
+    "categoria": "Matemática",
+    "pregunta": "¿Cómo se define un número racional?",
+    "opciones": ["Un número que no termina", "Un número que puede expresarse como el cociente de dos enteros", "Un número con raíz cuadrada negativa", "Un número que solo tiene decimales"],
+    "respuesta_correcta": "Un número que puede expresarse como el cociente de dos enteros",
+    "sustento": "Los racionales ($\\mathbb{Q}$) incluyen enteros y fracciones donde el denominador no es cero."
+  },
+  {
+    "id": 28,
+    "categoria": "Matemática",
+    "pregunta": "¿Qué representa la moda en un conjunto de datos estadísticos?",
+    "opciones": ["El promedio de los valores", "El valor central al ordenar los datos", "El valor que ocurre con mayor frecuencia", "La diferencia entre el máximo y el mínimo"],
+    "respuesta_correcta": "El valor que ocurre con mayor frecuencia",
+    "sustento": "Es la medida de tendencia central que identifica el dato más repetido."
+  },
+  {
+    "id": 29,
+    "categoria": "Matemática",
+    "pregunta": "En un sistema de coordenadas cartesianas, ¿qué nombre recibe el eje horizontal?",
+    "opciones": ["Eje de las ordenadas", "Eje de las abscisas", "Origen", "Vector"],
+    "respuesta_correcta": "Eje de las abscisas",
+    "sustento": "El eje horizontal se identifica tradicionalmente como el eje X."
+  },
+  {
+    "id": 30,
+    "categoria": "Matemática",
+    "pregunta": "¿Cuál es la probabilidad de obtener 'cara' al lanzar una moneda equilibrada?",
+    "opciones": ["1/4", "1/2", "1", "0"],
+    "respuesta_correcta": "1/2",
+    "sustento": "Hay un caso favorable sobre dos casos posibles (cara o cruz)."
+  },
+  {
+    "id": 31,
+    "categoria": "Matemática",
+    "pregunta": "En álgebra, ¿qué es un binomio?",
+    "opciones": ["Una expresión con un solo término", "Una expresión con tres términos", "Una expresión algebraica de dos términos unidos por suma o resta", "Una igualdad numérica"],
+    "respuesta_correcta": "Una expresión algebraica de dos términos unidos por suma o resta",
+    "sustento": "Ejemplos comunes son $x+y$ o $a^2-b^2$."
+  },
+  {
+    "id": 32,
+    "categoria": "Matemática",
+    "pregunta": "¿Qué indica el perímetro de una figura geométrica?",
+    "opciones": ["El espacio interior", "La suma de las longitudes de sus lados", "El volumen que ocupa", "La medida de sus ángulos"],
+    "respuesta_correcta": "La suma de las longitudes de sus lados",
+    "sustento": "Es la medida del contorno de una figura cerrada."
+  },
+  {
+    "id": 33,
+    "categoria": "Matemática",
+    "pregunta": "Si un número se multiplica por su recíproco (inverso multiplicativo), ¿cuál es el resultado?",
+    "opciones": ["Cero", "El mismo número", "Uno", "Negativo"],
+    "respuesta_correcta": "Uno",
+    "sustento": "Por ejemplo, $5 \\times (1/5) = 1$."
+  },
+  {
+    "id": 34,
+    "categoria": "Matemática",
+    "pregunta": "¿Qué es una magnitud inversamente proporcional?",
+    "opciones": ["Si una aumenta, la otra también aumenta", "Si una aumenta, la otra disminuye en la misma proporción", "No tienen relación", "Son magnitudes constantes"],
+    "respuesta_correcta": "Si una aumenta, la otra disminuye en la misma proporción",
+    "sustento": "Su producto permanece constante ($x \\cdot y = k$)."
+  },
+  {
+    "id": 35,
+    "categoria": "Matemática",
+    "pregunta": "¿Cuál es la fórmula para calcular el área de un círculo?",
+    "opciones": ["Base × Altura", "$\\pi \\times \\text{radio}^2$", "$2 \\times \\pi \\times \\text{radio}$", "Lado × Lado"],
+    "respuesta_correcta": "$\\pi \\times \\text{radio}^2$",
+    "sustento": "El área depende del cuadrado del radio multiplicado por la constante pi."
+  },
+  {
+    "id": 36,
+    "categoria": "Matemática",
+    "pregunta": "¿Qué representa el 'rango' en un conjunto de datos?",
+    "opciones": ["La suma de todos los datos", "La diferencia entre el valor máximo y el mínimo", "El dato más pequeño", "La desviación estándar"],
+    "respuesta_correcta": "La diferencia entre el valor máximo y el mínimo",
+    "sustento": "Indica la dispersión total de los datos en una muestra."
+  },
+  {
+    "id": 37,
+    "categoria": "Matemática",
+    "pregunta": "¿Cómo se llama el polígono de cinco lados?",
+    "opciones": ["Hexágono", "Octágono", "Pentágono", "Cuadrilátero"],
+    "respuesta_correcta": "Pentágono",
+    "sustento": "Los polígonos se nombran según su número de lados (penta = cinco)."
+  },
+  {
+    "id": 38,
+    "categoria": "Matemática",
+    "pregunta": "En una potencia, ¿qué indica el exponente?",
+    "opciones": ["Cuántas veces se suma la base", "Cuántas veces se multiplica la base por sí misma", "El valor de la raíz cuadrada", "La división de la base"],
+    "respuesta_correcta": "Cuántas veces se multiplica la base por sí misma",
+    "sustento": "Es una forma abreviada de multiplicación repetida."
+  },
+  {
+    "id": 39,
+    "categoria": "Matemática",
+    "pregunta": "¿Qué es una identidad matemática?",
+    "opciones": ["Una ecuación sin solución", "Una igualdad que es verdadera para cualquier valor de las variables", "Una operación con números primos", "Un error de cálculo"],
+    "respuesta_correcta": "Una igualdad que es verdadera para cualquier valor de las variables",
+    "sustento": "Ejemplo: $(a+b)^2 = a^2 + 2ab + b^2$."
+  },
+  {
+    "id": 40,
+    "categoria": "Matemática",
+    "pregunta": "¿Qué concepto matemático describe un crecimiento sin límite?",
+    "opciones": ["Cero", "Variable", "Infinito", "Logaritmo"],
+    "respuesta_correcta": "Infinito",
+    "sustento": "El infinito no es un número real, sino una idea que representa algo que no tiene fin o término."
+  },
+  {
+    "id": 41,
+    "categoria": "Química",
+    "pregunta": "¿Dónde se concentra casi la totalidad de la masa de un átomo?",
+    "opciones": ["En los electrones", "En la corteza", "En el núcleo", "En los niveles de energía"],
+    "respuesta_correcta": "En el núcleo",
+    "sustento": "El núcleo contiene protones y neutrones, que son mucho más pesados que los electrones."
+  },
+  {
+    "id": 42,
+    "categoria": "Química",
+    "pregunta": "¿Qué partícula subatómica tiene carga eléctrica negativa?",
+    "opciones": ["Protón", "Neutrón", "Electrón", "Positón"],
+    "respuesta_correcta": "Electrón",
+    "sustento": "Los electrones orbitan el núcleo y tienen una carga de $-1$."
+  },
+  {
+    "id": 43,
+    "categoria": "Química",
+    "pregunta": "¿Qué determina la identidad de un elemento químico (Número Atómico)?",
+    "opciones": ["El número de neutrones", "El número de protones", "La suma de protones y electrones", "El color del elemento"],
+    "respuesta_correcta": "El número de protones",
+    "sustento": "El número atómico ($Z$) es único para cada elemento y corresponde a la cantidad de protones en su núcleo."
+  },
+  {
+    "id": 44,
+    "categoria": "Química",
+    "pregunta": "¿Cómo se denominan los átomos de un mismo elemento con diferente número de neutrones?",
+    "opciones": ["Iones", "Isótopos", "Moléculas", "Isómeros"],
+    "respuesta_correcta": "Isótopos",
+    "sustento": "Tienen igual número atómico pero diferente número másico debido a los neutrones."
+  },
+  {
+    "id": 45,
+    "categoria": "Química",
+    "pregunta": "¿Cuál es la característica principal de un enlace iónico?",
+    "opciones": ["Compartición de electrones", "Transferencia de electrones de un átomo a otro", "Atracción entre gases nobles", "Fuerzas metálicas"],
+    "respuesta_correcta": "Transferencia de electrones de un átomo a otro",
+    "sustento": "Ocurre generalmente entre metales y no metales, creando iones con cargas opuestas."
+  },
+  {
+    "id": 46,
+    "categoria": "Química",
+    "pregunta": "¿Qué sucede en un enlace covalente?",
+    "opciones": ["Se pierden electrones", "Se ganan electrones", "Los átomos comparten uno o más pares de electrones", "Los átomos se repelen"],
+    "respuesta_correcta": "Los átomos comparten uno o más pares de electrones",
+    "sustento": "Este enlace es típico entre elementos no metálicos para alcanzar estabilidad."
+  },
+  {
+    "id": 47,
+    "categoria": "Química",
+    "pregunta": "¿Qué escala se utiliza para medir la acidez o basicidad de una solución?",
+    "opciones": ["Escala Kelvin", "Escala de Richter", "Escala de pH", "Escala de Mohs"],
+    "respuesta_correcta": "Escala de pH",
+    "sustento": "Va de 0 a 14, donde 7 es neutro, menos de 7 es ácido y más de 7 es básico."
+  },
+  {
+    "id": 48,
+    "categoria": "Química",
+    "pregunta": "¿Cómo se llama el proceso en el que un sólido pasa directamente a gas sin pasar por líquido?",
+    "opciones": ["Evaporación", "Sublimación", "Condensación", "Fusión"],
+    "respuesta_correcta": "Sublimación",
+    "sustento": "Ejemplos comunes son el hielo seco o la naftalina."
+  },
+  {
+    "id": 49,
+    "categoria": "Química",
+    "pregunta": "¿Cuál es el elemento más abundante en el universo?",
+    "opciones": ["Oxígeno", "Helio", "Hidrógeno", "Carbono"],
+    "respuesta_correcta": "Hidrógeno",
+    "sustento": "Constituye aproximadamente el 75% de la masa elemental del universo."
+  },
+  {
+    "id": 50,
+    "categoria": "Química",
+    "pregunta": "¿Qué indica la Ley de Conservación de la Masa de Lavoisier?",
+    "opciones": ["La masa aumenta en una reacción", "La masa se pierde al quemar algo", "La masa no se crea ni se destruye, solo se transforma", "La masa depende del volumen"],
+    "respuesta_correcta": "La masa no se crea ni se destruye, solo se transforma",
+    "sustento": "En una reacción química, la masa total de los reactivos es igual a la masa total de los productos."
+  },
+  {
+    "id": 51,
+    "categoria": "Química",
+    "pregunta": "¿Qué nombre recibe la fila horizontal en la Tabla Periódica de los elementos?",
+    "opciones": ["Grupo", "Familia", "Periodo", "Serie"],
+    "respuesta_correcta": "Periodo",
+    "sustento": "Los periodos indican el nivel de energía más externo que ocupan los electrones de los átomos de dichos elementos."
+  },
+  {
+    "id": 52,
+    "categoria": "Química",
+    "pregunta": "¿Cuál es el gas noble más ligero y el segundo elemento más abundante del universo?",
+    "opciones": ["Argón", "Neón", "Helio", "Radón"],
+    "respuesta_correcta": "Helio",
+    "sustento": "El helio es un gas inerte que se encuentra en grandes cantidades en las estrellas debido a la fusión nuclear."
+  },
+  {
+    "id": 53,
+    "categoria": "Química",
+    "pregunta": "¿Qué tipo de mezcla es aquella en la que sus componentes no se pueden distinguir a simple vista?",
+    "opciones": ["Heterogénea", "Homogénea", "Coloide", "Suspensión"],
+    "respuesta_correcta": "Homogénea",
+    "sustento": "En las mezclas homogéneas o soluciones, la composición es uniforme en toda la muestra."
+  },
+  {
+    "id": 54,
+    "categoria": "Química",
+    "pregunta": "¿Cuál es la unidad de medida de la cantidad de sustancia en el Sistema Internacional?",
+    "opciones": ["Gramo", "Mol", "Litro", "Pascal"],
+    "respuesta_correcta": "Mol",
+    "sustento": "Un mol contiene exactamente $6.022 \times 10^{23}$ entidades elementales (Número de Avogadro)."
+  },
+  {
+    "id": 55,
+    "categoria": "Química",
+    "pregunta": "¿Qué partícula del átomo participa directamente en la formación de enlaces químicos?",
+    "opciones": ["Protón", "Neutrón", "Electrón de valencia", "Núcleo"],
+    "respuesta_correcta": "Electrón de valencia",
+    "sustento": "Los electrones de valencia son los que se encuentran en el último nivel de energía y se comparten o transfieren."
+  },
+  {
+    "id": 56,
+    "categoria": "Química",
+    "pregunta": "¿Cómo se define una reacción exotérmica?",
+    "opciones": ["Absorbe calor del entorno", "Libera energía en forma de calor", "No produce cambios de temperatura", "Requiere luz solar"],
+    "respuesta_correcta": "Libera energía en forma de calor",
+    "sustento": "En estas reacciones, la energía de los productos es menor que la de los reactivos, liberando el exceso al medio."
+  },
+  {
+    "id": 57,
+    "categoria": "Química",
+    "pregunta": "¿Qué elemento es la base fundamental de la química orgánica?",
+    "opciones": ["Nitrógeno", "Oxígeno", "Carbono", "Hierro"],
+    "respuesta_correcta": "Carbono",
+    "sustento": "El carbono tiene la capacidad de formar cadenas largas y estables (concatenación) debido a su tetravalencia."
+  },
+  {
+    "id": 58,
+    "categoria": "Química",
+    "pregunta": "¿Cuál es el estado de la materia que tiene forma y volumen definidos?",
+    "opciones": ["Líquido", "Gaseoso", "Sólido", "Plasma"],
+    "respuesta_correcta": "Sólido",
+    "sustento": "En el estado sólido, las fuerzas de atracción intermoleculares son lo suficientemente fuertes para mantener las partículas en posiciones fijas."
+  },
+  {
+    "id": 59,
+    "categoria": "Química",
+    "pregunta": "¿Qué ocurre en un proceso de oxidación desde el punto de vista electrónico?",
+    "opciones": ["Ganancia de electrones", "Pérdida de electrones", "Intercambio de neutrones", "Aumento de protones"],
+    "respuesta_correcta": "Pérdida de electrones",
+    "sustento": "La oxidación implica que un átomo aumenta su estado de oxidación al ceder electrones."
+  },
+  {
+    "id": 60,
+    "categoria": "Química",
+    "pregunta": "¿Cuál es el componente principal del aire que respiramos (aprox. 78%)?",
+    "opciones": ["Oxígeno", "Dióxido de carbono", "Nitrógeno", "Argón"],
+    "respuesta_correcta": "Nitrógeno",
+    "sustento": "Aunque el oxígeno es vital, el nitrógeno gaseoso ($N_2$) es el gas más prevalente en la atmósfera terrestre."
+  },
+  {
+    "id": 61,
+    "categoria": "Geografía",
+    "pregunta": "¿Qué fenómeno geológico explica la formación de la Cordillera de los Andes?",
+    "opciones": ["Erosión eólica", "Subducción de placas tectónicas", "Glaciación cuaternaria", "Sedimentación marina"],
+    "respuesta_correcta": "Subducción de placas tectónicas",
+    "sustento": "La placa de Nazca se hunde bajo la placa Sudamericana, elevando la corteza y generando actividad volcánica."
+  },
+  {
+    "id": 62,
+    "categoria": "Geografía",
+    "pregunta": "¿Cuál es el lago navegable más alto del mundo, compartido por Bolivia y Perú?",
+    "opciones": ["Lago Poopó", "Lago Titicaca", "Lago Baikal", "Lago Victoria"],
+    "respuesta_correcta": "Lago Titicaca",
+    "sustento": "Ubicado a 3,812 msnm, es una reserva hídrica fundamental para la región andina."
+  },
+  {
+    "id": 63,
+    "categoria": "Geografía",
+    "pregunta": "¿Cómo se denomina a la capa de gases que rodea la Tierra?",
+    "opciones": ["Hidrósfera", "Litósfera", "Atmósfera", "Biósfera"],
+    "respuesta_correcta": "Atmósfera",
+    "sustento": "Protege la vida absorbiendo radiación ultravioleta y regulando la temperatura global."
+  },
+  {
+    "id": 64,
+    "categoria": "Geografía",
+    "pregunta": "¿Cuál es la línea imaginaria que divide a la Tierra en los hemisferios Norte y Sur?",
+    "opciones": ["Meridiano de Greenwich", "Trópico de Cáncer", "Línea del Ecuador", "Círculo Polar Ártico"],
+    "respuesta_correcta": "Línea del Ecuador",
+    "sustento": "Es el círculo máximo perpendicular al eje de rotación de la Tierra (latitud 0°)."
+  },
+  {
+    "id": 65,
+    "categoria": "Geografía",
+    "pregunta": "¿Qué desierto boliviano es considerado el depósito de litio más grande del mundo?",
+    "opciones": ["Salar de Coipasa", "Salar de Uyuni", "Desierto de Atacama", "Desierto de Siloli"],
+    "respuesta_correcta": "Salar de Uyuni",
+    "sustento": "Con más de 10,000 $km^2$, es el mayor desierto de sal continuo y alto del planeta."
+  },
+  {
+    "id": 66,
+    "categoria": "Geografía",
+    "pregunta": "¿Cuál es el río más largo y caudaloso del mundo?",
+    "opciones": ["Nilo", "Misisipi", "Amazonas", "Yangtsé"],
+    "respuesta_correcta": "Amazonas",
+    "sustento": "Su cuenca abarca gran parte de Sudamérica y aporta la mayor cantidad de agua dulce al océano Atlántico."
+  },
+  {
+    "id": 67,
+    "categoria": "Geografía",
+    "pregunta": "¿Qué sector de la economía se encarga de la extracción de recursos naturales (minería, agricultura)?",
+    "opciones": ["Sector primario", "Sector secundario", "Sector terciario", "Sector cuaternario"],
+    "respuesta_correcta": "Sector primario",
+    "sustento": "Este sector obtiene materias primas directamente de la naturaleza sin procesos de transformación industrial."
+  },
+  {
+    "id": 68,
+    "categoria": "Geografía",
+    "pregunta": "¿Cuál es el continente más extenso y poblado de la Tierra?",
+    "opciones": ["América", "África", "Asia", "Europa"],
+    "respuesta_correcta": "Asia",
+    "sustento": "Asia concentra más del 60% de la población mundial y posee la mayor superficie terrestre."
+  },
+  {
+    "id": 69,
+    "categoria": "Geografía",
+    "pregunta": "¿Qué nombre recibe el estudio de la población mediante estadísticas de natalidad y mortalidad?",
+    "opciones": ["Geología", "Demografía", "Antropología", "Cartografía"],
+    "respuesta_correcta": "Demografía",
+    "sustento": "La demografía analiza la estructura, evolución y características de las poblaciones humanas."
+  },
+  {
+    "id": 70,
+    "categoria": "Geografía",
+    "pregunta": "¿Cuál es la montaña más alta del mundo sobre el nivel del mar?",
+    "opciones": ["K2", "Aconcagua", "Monte Everest", "Sajama"],
+    "respuesta_correcta": "Monte Everest",
+    "sustento": "Situado en la cordillera del Himalaya, alcanza los 8,848 metros de altura."
+  },
+  {
+    "id": 71,
+    "categoria": "Geografía",
+    "pregunta": "¿Qué país no tiene salida soberana al mar en Sudamérica además de Bolivia?",
+    "opciones": ["Uruguay", "Paraguay", "Ecuador", "Surinam"],
+    "respuesta_correcta": "Paraguay",
+    "sustento": "Bolivia y Paraguay son los únicos dos países mediterráneos del subcontinente sudamericano."
+  },
+  {
+    "id": 72,
+    "categoria": "Geografía",
+    "pregunta": "¿Cómo se llama la zona de Bolivia caracterizada por ser una llanura de baja altitud y clima tropical?",
+    "opciones": ["Altiplano", "Valles", "Oriente (Llanos)", "Yungas"],
+    "respuesta_correcta": "Oriente (Llanos)",
+    "sustento": "Abarca departamentos como Santa Cruz, Beni y Pando, con ecosistemas de selva y sabana."
+  },
+  {
+    "id": 73,
+    "categoria": "Geografía",
+    "pregunta": "¿Qué instrumento se utiliza para representar la superficie curva de la Tierra en un plano?",
+    "opciones": ["Globo terráqueo", "Mapa", "Brújula", "GPS"],
+    "respuesta_correcta": "Mapa",
+    "sustento": "La cartografía utiliza proyecciones para trasladar la información de una esfera a una superficie plana."
+  },
+  {
+    "id": 74,
+    "categoria": "Geografía",
+    "pregunta": "¿Cuál es el océano más grande del planeta?",
+    "opciones": ["Atlántico", "Índico", "Pacífico", "Ártico"],
+    "respuesta_correcta": "Pacífico",
+    "sustento": "Cubre aproximadamente un tercio de la superficie terrestre, superando la masa de todos los continentes juntos."
+  },
+  {
+    "id": 75,
+    "categoria": "Geografía",
+    "pregunta": "¿En qué departamento de Bolivia se encuentra el Cerro Rico de Potosí?",
+    "opciones": ["Oruro", "Chuquisaca", "Potosí", "La Paz"],
+    "respuesta_correcta": "Potosí",
+    "sustento": "Históricamente fue la fuente de plata más importante del mundo durante la colonia española."
+  },
+  {
+    "id": 76,
+    "categoria": "Geografía",
+    "pregunta": "¿Qué fenómeno climático cíclico calienta las aguas del Pacífico y altera las lluvias a nivel global?",
+    "opciones": ["La Niña", "El Niño", "Efecto Invernadero", "Monzón"],
+    "respuesta_correcta": "El Niño",
+    "sustento": "Es un evento de variabilidad climática que afecta principalmente las costas de Sudamérica."
+  },
+  {
+    "id": 77,
+    "categoria": "Geografía",
+    "pregunta": "¿Cuál es la capital constitucional de Bolivia?",
+    "opciones": ["La Paz", "Cochabamba", "Sucre", "Santa Cruz"],
+    "respuesta_correcta": "Sucre",
+    "sustento": "Sucre es la capital constitucional, mientras que La Paz es la sede de los órganos Ejecutivo y Legislativo."
+  },
+  {
+    "id": 78,
+    "categoria": "Geografía",
+    "pregunta": "¿Qué tipo de energía se obtiene del calor interno de la Tierra?",
+    "opciones": ["Eólica", "Geotérmica", "Hidráulica", "Solar"],
+    "respuesta_correcta": "Geotérmica",
+    "sustento": "Se aprovecha el vapor o agua caliente de zonas volcánicas o fallas geológicas para generar electricidad."
+  },
+  {
+    "id": 79,
+    "categoria": "Geografía",
+    "pregunta": "¿Cómo se llama el estrecho que separa América de Asia?",
+    "opciones": ["Estrecho de Magallanes", "Estrecho de Gibraltar", "Estrecho de Bering", "Canal de Panamá"],
+    "respuesta_correcta": "Estrecho de Bering",
+    "sustento": "Es el punto de mayor proximidad entre los continentes americano y asiático."
+  },
+  {
+    "id": 80,
+    "categoria": "Geografía",
+    "pregunta": "¿Qué recurso natural renovable es fundamental para la producción de energía hidroeléctrica?",
+    "opciones": ["Viento", "Agua", "Petróleo", "Uranio"],
+    "respuesta_correcta": "Agua",
+    "sustento": "Se utiliza la energía cinética de los ríos para mover turbinas y generar corriente eléctrica."
+  },
+  {
+    "id": 81,
+    "categoria": "Psicología",
+    "pregunta": "¿Qué capacidad permite a las personas reconocer, comprender y gestionar sus propias emociones y las de los demás?",
+    "opciones": ["Inteligencia lógico-matemática", "Inteligencia emocional", "Resiliencia", "Empatía cognitiva"],
+    "respuesta_correcta": "Inteligencia emocional",
+    "sustento": "La inteligencia emocional es fundamental para el bienestar personal y social, facilitando la comunicación y la resolución de conflictos."
+  },
+  {
+    "id": 82,
+    "categoria": "Psicología",
+    "pregunta": "¿Qué enfoque psicológico introducido por Sigmund Freud se centra en el estudio del inconsciente?",
+    "opciones": ["Conductismo", "Humanismo", "Psicoanálisis", "Gestalt"],
+    "respuesta_correcta": "Psicoanálisis",
+    "sustento": "El psicoanálisis explora cómo los procesos inconscientes y las experiencias infantiles influyen en el comportamiento y la personalidad."
+  },
+  {
+    "id": 83,
+    "categoria": "Psicología",
+    "pregunta": "¿Cómo se denomina el aprendizaje que ocurre al observar las acciones de otros y sus consecuencias?",
+    "opciones": ["Condicionamiento clásico", "Aprendizaje vicario o por observación", "Memoria a corto plazo", "Ensayo y error"],
+    "respuesta_correcta": "Aprendizaje vicario o por observación",
+    "sustento": "Propuesto por Albert Bandura, este aprendizaje destaca la importancia del modelado social en la adquisición de nuevas conductas."
+  },
+  {
+    "id": 84,
+    "categoria": "Psicología",
+    "pregunta": "¿Qué proceso cognitivo permite seleccionar información relevante mientras se ignoran otros estímulos?",
+    "opciones": ["Percepción", "Atención", "Memoria", "Pensamiento"],
+    "respuesta_correcta": "Atención",
+    "sustento": "La atención actúa como un mecanismo de filtrado esencial para el procesamiento eficiente de la información en el cerebro."
+  },
+  {
+    "id": 85,
+    "categoria": "Psicología",
+    "pregunta": "¿Qué tipo de memoria permite almacenar información por periodos prolongados, incluso de forma permanente?",
+    "opciones": ["Memoria sensorial", "Memoria de corto plazo", "Memoria de largo plazo", "Memoria de trabajo"],
+    "respuesta_correcta": "Memoria de largo plazo",
+    "sustento": "Es el sistema de almacenamiento de información que retiene conocimientos y experiencias durante años."
+  },
+  {
+    "id": 86,
+    "categoria": "Psicología",
+    "pregunta": "¿Quién propuso las etapas del desarrollo cognitivo como la sensoriomotriz y la de operaciones concretas?",
+    "opciones": ["Lev Vygotsky", "Jean Piaget", "Erik Erikson", "Abraham Maslow"],
+    "respuesta_correcta": "Jean Piaget",
+    "sustento": "Piaget describió cómo los niños construyen su modelo mental del mundo a través de etapas de maduración biológica."
+  },
+  {
+    "id": 87,
+    "categoria": "Psicología",
+    "pregunta": "¿Qué nombre recibe la respuesta física y psicológica ante demandas percibidas como desafiantes o amenazantes?",
+    "opciones": ["Ansiedad", "Estrés", "Depresión", "Fobia"],
+    "respuesta_correcta": "Estrés",
+    "sustento": "El estrés es una reacción natural del organismo para prepararse ante situaciones que requieren un esfuerzo adicional."
+  },
+  {
+    "id": 88,
+    "categoria": "Psicología",
+    "pregunta": "¿Qué concepto define la creencia en la propia capacidad para organizar y ejecutar acciones necesarias para manejar situaciones?",
+    "opciones": ["Autoestima", "Autoeficacia", "Autoconcepto", "Autocontrol"],
+    "respuesta_correcta": "Autoeficacia",
+    "sustento": "La autoeficacia influye en cómo las personas sienten, piensan, se motivan y se comportan ante los desafíos."
+  },
+  {
+    "id": 89,
+    "categoria": "Psicología",
+    "pregunta": "¿Qué proceso psicológico nos permite interpretar y dar sentido a las sensaciones que recibimos del entorno?",
+    "opciones": ["Sensación", "Percepción", "Intuición", "Atención"],
+    "respuesta_correcta": "Percepción",
+    "sustento": "La percepción organiza e interpreta los estímulos sensoriales para comprender la realidad circundante."
+  },
+  {
+    "id": 90,
+    "categoria": "Psicología",
+    "pregunta": "¿Qué estilo de comunicación se caracteriza por expresar opiniones de manera directa, honesta y respetuosa?",
+    "opciones": ["Pasivo", "Agresivo", "Asertivo", "Manipulador"],
+    "respuesta_correcta": "Asertivo",
+    "sustento": "La asertividad permite defender los derechos propios sin agredir ni someterse a la voluntad de otros."
+  },
+  {
+    "id": 91,
+    "categoria": "Psicología",
+    "pregunta": "¿Qué término describe la capacidad de volver a un estado de equilibrio tras vivir una situación traumática?",
+    "opciones": ["Flexibilidad", "Resiliencia", "Adaptación", "Fortaleza"],
+    "respuesta_correcta": "Resiliencia",
+    "sustento": "La resiliencia implica superar la adversidad y salir fortalecido de las experiencias difíciles."
+  },
+  {
+    "id": 92,
+    "categoria": "Psicología",
+    "pregunta": "¿Qué nombre recibe el vínculo afectivo intenso entre un infante y sus cuidadores?",
+    "opciones": ["Socialización", "Apego", "Dependencia", "Empatía"],
+    "respuesta_correcta": "Apego",
+    "sustento": "El apego es fundamental para el desarrollo emocional y la seguridad del niño en sus primeros años."
+  },
+  {
+    "id": 93,
+    "categoria": "Psicología",
+    "pregunta": "¿Qué proceso permite mantener información temporalmente para realizar tareas cognitivas complejas?",
+    "opciones": ["Memoria episódica", "Memoria de trabajo", "Memoria procedimental", "Memoria semántica"],
+    "respuesta_correcta": "Memoria de trabajo",
+    "sustento": "La memoria de trabajo es un sistema de capacidad limitada que permite el procesamiento activo de información."
+  },
+  {
+    "id": 94,
+    "categoria": "Psicología",
+    "pregunta": "¿Qué fenómeno ocurre cuando la presencia de otros mejora el rendimiento en tareas sencillas?",
+    "opciones": ["Conformidad social", "Facilitación social", "Holgazanería social", "Obediencia"],
+    "respuesta_correcta": "Facilitación social",
+    "sustento": "Es la tendencia de las personas a realizar mejor las tareas fáciles cuando están siendo observadas."
+  },
+  {
+    "id": 95,
+    "categoria": "Psicología",
+    "pregunta": "¿Cómo se denomina al conjunto de rasgos que configuran la manera de ser de una persona y la diferencian de los demás?",
+    "opciones": ["Carácter", "Temperamento", "Personalidad", "Identidad"],
+    "respuesta_correcta": "Personalidad",
+    "sustento": "La personalidad engloba patrones relativos de pensamiento, sentimiento y comportamiento que son estables."
+  },
+  {
+    "id": 96,
+    "categoria": "Psicología",
+    "pregunta": "¿Qué concepto define la comprensión y el compartir los estados emocionales de otra persona?",
+    "opciones": ["Simpatía", "Empatía", "Solidaridad", "Altruismo"],
+    "respuesta_correcta": "Empatía",
+    "sustento": "La empatía permite 'ponerse en el lugar del otro', facilitando las relaciones pro-sociales."
+  },
+  {
+    "id": 97,
+    "categoria": "Psicología",
+    "pregunta": "¿Qué tipo de condicionamiento se basa en el aprendizaje por consecuencias (premios y castigos)?",
+    "opciones": ["Condicionamiento clásico", "Condicionamiento operante", "Aprendizaje latente", "Insight"],
+    "respuesta_correcta": "Condicionamiento operante",
+    "sustento": "Propuesto por Skinner, sostiene que las conductas seguidas de refuerzos tienden a repetirse."
+  },
+  {
+    "id": 98,
+    "categoria": "Psicología",
+    "pregunta": "¿Qué proceso mental nos permite representar objetos o situaciones que no están presentes?",
+    "opciones": ["Razonamiento", "Imaginación", "Abstracción", "Intuición"],
+    "respuesta_correcta": "Imaginación",
+    "sustento": "La imaginación es la facultad de crear imágenes mentales de cosas no percibidas por los sentidos."
+  },
+  {
+    "id": 99,
+    "categoria": "Psicología",
+    "pregunta": "¿Qué etapa del desarrollo, según Erikson, se caracteriza por la búsqueda de la propia identidad?",
+    "opciones": ["Niñez temprana", "Adolescencia", "Adultez joven", "Vejez"],
+    "respuesta_correcta": "Adolescencia",
+    "sustento": "En esta etapa se experimenta la crisis de 'Identidad frente a Confusión de roles'."
+  },
+  {
+    "id": 100,
+    "categoria": "Psicología",
+    "pregunta": "¿Qué nombre recibe el estudio de cómo los pensamientos y conductas son influidos por otras personas?",
+    "opciones": ["Psicología clínica", "Psicología social", "Psicología educativa", "Psicología organizacional"],
+    "respuesta_correcta": "Psicología social",
+    "sustento": "La psicología social analiza la interacción entre el individuo y su entorno social."
+  },
+  {
+    "id": 101,
+    "categoria": "Filosofía",
+    "pregunta": "¿Qué rama de la filosofía se ocupa del estudio del conocimiento, su origen y validez?",
+    "opciones": ["Ontología", "Ética", "Epistemología", "Estética"],
+    "respuesta_correcta": "Epistemología",
+    "sustento": "La epistemología analiza los fundamentos y métodos del conocimiento científico y humano."
+  },
+  {
+    "id": 102,
+    "categoria": "Filosofía",
+    "pregunta": "¿Cuál es la rama de la filosofía que estudia la moral, la virtud y el deber?",
+    "opciones": ["Metafísica", "Ética", "Lógica", "Antropología"],
+    "respuesta_correcta": "Ética",
+    "sustento": "La ética reflexiona sobre lo que es bueno o malo en la conducta humana y los principios que la rigen."
+  },
+  {
+    "id": 103,
+    "categoria": "Filosofía",
+    "pregunta": "¿Qué método socrático consiste en hacer preguntas para que el interlocutor descubra la verdad por sí mismo?",
+    "opciones": ["Dialéctica", "Mayéutica", "Silogismo", "Duda metódica"],
+    "respuesta_correcta": "Mayéutica",
+    "sustento": "La mayéutica ayuda a 'dar a luz' a las ideas a través del diálogo interrogativo."
+  },
+  {
+    "id": 104,
+    "categoria": "Filosofía",
+    "pregunta": "¿Qué corriente sostiene que la razón es la principal fuente del conocimiento humano?",
+    "opciones": ["Empirismo", "Racionalismo", "Escepticismo", "Dogmatismo"],
+    "respuesta_correcta": "Racionalismo",
+    "sustento": "El racionalismo prioriza la deducción lógica y la razón sobre la experiencia sensible."
+  },
+  {
+    "id": 105,
+    "categoria": "Filosofía",
+    "pregunta": "¿Qué filósofo es autor de la 'Alegoría de la caverna' para explicar el conocimiento?",
+    "opciones": ["Aristóteles", "Sócrates", "Platón", "Heráclito"],
+    "respuesta_correcta": "Platón",
+    "sustento": "Platón distingue entre el mundo de las sombras (apariencias) y el mundo de las ideas (verdad)."
+  },
+  {
+    "id": 106,
+    "categoria": "Filosofía",
+    "pregunta": "¿Qué rama de la filosofía estudia la naturaleza del ser y la realidad?",
+    "opciones": ["Gnoseología", "Ontología", "Ética", "Lógica"],
+    "respuesta_correcta": "Ontología",
+    "sustento": "La ontología busca determinar las categorías fundamentales del ser y la existencia."
+  },
+  {
+    "id": 107,
+    "categoria": "Filosofía",
+    "pregunta": "¿Qué filósofo griego fue el creador de la lógica formal y el silogismo?",
+    "opciones": ["Platón", "Pitágoras", "Aristóteles", "Epicuro"],
+    "respuesta_correcta": "Aristóteles",
+    "sustento": "Aristóteles estableció las bases del razonamiento deductivo clásico."
+  },
+  {
+    "id": 108,
+    "categoria": "Filosofía",
+    "pregunta": "¿Qué corriente sostiene que el conocimiento proviene únicamente de la experiencia sensorial?",
+    "opciones": ["Racionalismo", "Idealismo", "Empirismo", "Existencialismo"],
+    "respuesta_correcta": "Empirismo",
+    "sustento": "El empirismo afirma que la mente es una 'tabla rasa' que se llena a través de la percepción."
+  },
+  {
+    "id": 109,
+    "categoria": "Filosofía",
+    "pregunta": "¿Cuál es la rama de la filosofía que estudia la belleza y el arte?",
+    "opciones": ["Ética", "Estética", "Metafísica", "Retórica"],
+    "respuesta_correcta": "Estética",
+    "sustento": "La estética analiza la esencia del arte y la percepción de lo bello."
+  },
+  {
+    "id": 110,
+    "categoria": "Filosofía",
+    "pregunta": "¿Qué filósofo moderno es famoso por la frase 'Pienso, luego existo'?",
+    "opciones": ["Immanuel Kant", "René Descartes", "John Locke", "David Hume"],
+    "respuesta_correcta": "René Descartes",
+    "sustento": "Es el punto de partida de la duda metódica para hallar una verdad incuestionable."
+  },
+  {
+    "id": 111,
+    "categoria": "Filosofía",
+    "pregunta": "¿Qué concepto define una proposición que se considera evidente y no requiere demostración?",
+    "opciones": ["Hipótesis", "Axioma", "Teoría", "Falacia"],
+    "respuesta_correcta": "Axioma",
+    "sustento": "Los axiomas son principios básicos a partir de los cuales se construyen sistemas lógicos."
+  },
+  {
+    "id": 112,
+    "categoria": "Filosofía",
+    "pregunta": "¿Qué corriente del siglo XX se centra en la libertad individual y la angustia de existir?",
+    "opciones": ["Positivismo", "Existencialismo", "Estructuralismo", "Marxismo"],
+    "respuesta_correcta": "Existencialismo",
+    "sustento": "El existencialismo analiza la condición humana y la responsabilidad del individuo."
+  },
+  {
+    "id": 113,
+    "categoria": "Filosofía",
+    "pregunta": "¿Qué filósofo propuso el 'imperativo categórico' como base de la moral?",
+    "opciones": ["Friedrich Nietzsche", "Immanuel Kant", "Jean-Jacques Rousseau", "Thomas Hobbes"],
+    "respuesta_correcta": "Immanuel Kant",
+    "sustento": "Sostiene que debemos actuar según normas que quisiéramos que se volvieran ley universal."
+  },
+  {
+    "id": 114,
+    "categoria": "Filosofía",
+    "pregunta": "¿Qué término describe el estudio de la finalidad o el propósito de las cosas?",
+    "opciones": ["Deontología", "Teleología", "Cosmología", "Escatología"],
+    "respuesta_correcta": "Teleología",
+    "sustento": "La teleología analiza los fines o metas que persiguen los procesos naturales."
+  },
+  {
+    "id": 115,
+    "categoria": "Filosofía",
+    "pregunta": "¿Qué filósofo alemán proclamó 'la muerte de Dios' y el 'Superhombre'?",
+    "opciones": ["Karl Marx", "Friedrich Nietzsche", "Arthur Schopenhauer", "Martin Heidegger"],
+    "respuesta_correcta": "Friedrich Nietzsche",
+    "sustento": "Nietzsche criticó la moral tradicional y propuso la creación de nuevos valores."
+  },
+  {
+    "id": 116,
+    "categoria": "Filosofía",
+    "pregunta": "¿Qué rama de la filosofía estudia las leyes del pensamiento y el razonamiento correcto?",
+    "opciones": ["Metafísica", "Epistemología", "Lógica", "Ética"],
+    "respuesta_correcta": "Lógica",
+    "sustento": "La lógica analiza la estructura de los argumentos para distinguir razonamientos válidos."
+  },
+  {
+    "id": 117,
+    "categoria": "Filosofía",
+    "pregunta": "¿Qué filósofo político escribió 'El contrato social'?",
+    "opciones": ["John Locke", "Jean-Jacques Rousseau", "Baruch Spinoza", "Maquiavelo"],
+    "respuesta_correcta": "Jean-Jacques Rousseau",
+    "sustento": "Rousseau argumenta que la soberanía reside en la voluntad general del pueblo."
+  },
+  {
+    "id": 118,
+    "categoria": "Filosofía",
+    "pregunta": "¿Qué corriente antigua buscaba la felicidad a través de la ataraxia (tranquilidad del alma)?",
+    "opciones": ["Estoicismo", "Hedonismo", "Cinismo", "Escepticismo"],
+    "respuesta_correcta": "Estoicismo",
+    "sustento": "Los estoicos proponían la aceptación del destino y el dominio de las pasiones."
+  },
+  {
+    "id": 119,
+    "categoria": "Filosofía",
+    "pregunta": "¿Qué nombre recibe el estudio de la esencia del ser humano?",
+    "opciones": ["Antropología filosófica", "Sociología", "Psicología", "Teología"],
+    "respuesta_correcta": "Antropología filosófica",
+    "sustento": "Busca responder a la pregunta fundamental sobre qué define al ser humano."
+  },
+  {
+    "id": 120,
+    "categoria": "Filosofía",
+    "pregunta": "¿Qué filósofo medieval buscó armonizar la fe cristiana con Aristóteles?",
+    "opciones": ["San Agustín", "Santo Tomás de Aquino", "San Anselmo", "Guillermo de Ockham"],
+    "respuesta_correcta": "Santo Tomás de Aquino",
+    "sustento": "Integró la razón aristotélica como herramienta para comprender la revelación divina."
+  },
+  {
+    "id": 121,
+    "categoria": "Biología",
+    "pregunta": "¿Qué mecanismo propuesto por Darwin explica la evolución de las especies?",
+    "opciones": ["Mutación", "Selección natural", "Generación espontánea", "Deriva génica"],
+    "respuesta_correcta": "Selección natural",
+    "sustento": "Los individuos con rasgos favorables tienen más éxito reproductivo y sobreviven."
+  },
+  {
+    "id": 122,
+    "categoria": "Biología",
+    "pregunta": "¿Cuál es la unidad básica, estructural y funcional de los seres vivos?",
+    "opciones": ["Tejido", "Célula", "Átomo", "Proteína"],
+    "respuesta_correcta": "Célula",
+    "sustento": "La célula es la unidad mínima capaz de realizar las funciones vitales autónomamente."
+  },
+  {
+    "id": 123,
+    "categoria": "Biología",
+    "pregunta": "¿Qué nombre recibe el conjunto de poblaciones de diferentes especies en un área?",
+    "opciones": ["Ecosistema", "Bioma", "Comunidad biológica", "Biósfera"],
+    "respuesta_correcta": "Comunidad biológica",
+    "sustento": "Abarca a todos los seres vivos de un lugar y sus interacciones."
+  },
+  {
+    "id": 124,
+    "categoria": "Biología",
+    "pregunta": "¿Qué proceso permite mantener un equilibrio interno a pesar de cambios externos?",
+    "opciones": ["Metabolismo", "Osmosis", "Homeostasis", "Catabolismo"],
+    "respuesta_correcta": "Homeostasis",
+    "sustento": "Regula variables críticas como la temperatura y el pH para la vida."
+  },
+  {
+    "id": 125,
+    "categoria": "Biología",
+    "pregunta": "¿En qué orgánulo celular se produce la mayor parte de la energía (ATP)?",
+    "opciones": ["Ribosoma", "Mitocondria", "Aparato de Golgi", "Lisosoma"],
+    "respuesta_correcta": "Mitocondria",
+    "sustento": "Las mitocondrias realizan la respiración celular para obtener energía."
+  },
+  {
+    "id": 126,
+    "categoria": "Biología",
+    "pregunta": "¿Qué factores de un ecosistema están constituidos por elementos sin vida?",
+    "opciones": ["Factores bióticos", "Factores abióticos", "Consumidores", "Descomponedores"],
+    "respuesta_correcta": "Factores abióticos",
+    "sustento": "Son los componentes físicos y químicos no vivos del ambiente."
+  },
+  {
+    "id": 127,
+    "categoria": "Biología",
+    "pregunta": "¿Cuál es la molécula que contiene la información genética?",
+    "opciones": ["ARN", "Proteína", "ADN", "Glucosa"],
+    "respuesta_correcta": "ADN",
+    "sustento": "El ADN almacena las instrucciones para el desarrollo de los organismos."
+  },
+  {
+    "id": 128,
+    "categoria": "Biología",
+    "pregunta": "¿Qué proceso utilizan las plantas para convertir energía solar en química?",
+    "opciones": ["Respiración", "Fotosíntesis", "Transpiración", "Fermentación"],
+    "respuesta_correcta": "Fotosíntesis",
+    "sustento": "Transforma agua y CO2 en carbohidratos utilizando la luz solar."
+  },
+  {
+    "id": 129,
+    "categoria": "Biología",
+    "pregunta": "¿Cómo se denominan los organismos que fabrican su propio alimento?",
+    "opciones": ["Heterótrofos", "Autótrofos", "Saprofitos", "Parásitos"],
+    "respuesta_correcta": "Autótrofos",
+    "sustento": "Como las plantas, producen materia orgánica a partir de inorgánica."
+  },
+  {
+    "id": 130,
+    "categoria": "Biología",
+    "pregunta": "¿Qué tipo de reproducción implica la unión de óvulo y espermatozoide?",
+    "opciones": ["Asexual", "Sexual", "Bipartición", "Gemación"],
+    "respuesta_correcta": "Sexual",
+    "sustento": "Genera variabilidad genética al combinar el ADN de dos progenitores."
+  },
+  {
+    "id": 131,
+    "categoria": "Biología",
+    "pregunta": "¿Qué sistema del cuerpo se encarga del intercambio de oxígeno y CO2?",
+    "opciones": ["Digestivo", "Respiratorio", "Circulatorio", "Excretor"],
+    "respuesta_correcta": "Respiratorio",
+    "sustento": "Permite la entrada de oxígeno a la sangre y la salida de desechos gaseosos."
+  },
+  {
+    "id": 132,
+    "categoria": "Biología",
+    "pregunta": "¿Cuál es el órgano principal que bombea la sangre en el cuerpo?",
+    "opciones": ["Pulmón", "Cerebro", "Corazón", "Hígado"],
+    "respuesta_correcta": "Corazón",
+    "sustento": "Es el motor muscular que impulsa la sangre por todo el organismo."
+  },
+  {
+    "id": 133,
+    "categoria": "Biología",
+    "pregunta": "¿Qué pigmento verde en las plantas es esencial para la fotosíntesis?",
+    "opciones": ["Caroteno", "Hemoglobina", "Clorofila", "Melanina"],
+    "respuesta_correcta": "Clorofila",
+    "sustento": "Capta la energía luminosa dentro de los cloroplastos vegetales."
+  },
+  {
+    "id": 134,
+    "categoria": "Biología",
+    "pregunta": "¿Cómo se llama el proceso de división que crea células hijas idénticas?",
+    "opciones": ["Meiosis", "Mitosis", "Fecundación", "Cigosis"],
+    "respuesta_correcta": "Mitosis",
+    "sustento": "Permite el crecimiento y la reparación de tejidos en organismos."
+  },
+  {
+    "id": 135,
+    "categoria": "Biología",
+    "pregunta": "¿Qué reino agrupa a los organismos que absorben nutrientes en descomposición?",
+    "opciones": ["Plantae", "Fungi", "Animalia", "Protista"],
+    "respuesta_correcta": "Fungi",
+    "sustento": "Los hongos tienen nutrición saprófita descomponiendo materia orgánica."
+  },
+  {
+    "id": 136,
+    "categoria": "Biología",
+    "pregunta": "¿Cuál es la función principal de los glóbulos blancos?",
+    "opciones": ["Oxígeno", "Coagulación", "Defensa", "Hormonas"],
+    "respuesta_correcta": "Defensa",
+    "sustento": "Combaten infecciones causadas por agentes patógenos externos."
+  },
+  {
+    "id": 137,
+    "categoria": "Biología",
+    "pregunta": "¿Qué parte de la planta absorbe agua y minerales del suelo?",
+    "opciones": ["Tallo", "Hoja", "Raíz", "Fruto"],
+    "respuesta_correcta": "Raíz",
+    "sustento": "Fija la planta y es el principal órgano de captación de nutrientes."
+  },
+  {
+    "id": 138,
+    "categoria": "Biología",
+    "pregunta": "¿Cómo se denomina el cambio en la secuencia del ADN?",
+    "opciones": ["Evolución", "Adaptación", "Mutación", "Selección"],
+    "respuesta_correcta": "Mutación",
+    "sustento": "Es la fuente primaria de variabilidad genética en las especies."
+  },
+  {
+    "id": 139,
+    "categoria": "Biología",
+    "pregunta": "¿Qué vitamina se sintetiza mediante la exposición al sol?",
+    "opciones": ["Vitamina A", "Vitamina C", "Vitamina D", "Vitamina K"],
+    "respuesta_correcta": "Vitamina D",
+    "sustento": "La radiación solar permite al cuerpo producir esta vitamina esencial."
+  },
+  {
+    "id": 140,
+    "categoria": "Biología",
+    "pregunta": "¿Qué proceso mueve el agua a través de una membrana semipermeable?",
+    "opciones": ["Difusión", "Diálisis", "Osmosis", "Fagocitosis"],
+    "respuesta_correcta": "Osmosis",
+    "sustento": "Equilibra las concentraciones de solutos a ambos lados de la membrana."
+  },
+  {
+    "id": 141,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿Cuál es la función principal de un sistema operativo en una computadora?",
+    "opciones": ["Crear documentos de texto", "Administrar los recursos del hardware y software", "Navegar exclusivamente por internet", "Diseñar imágenes gráficas"],
+    "respuesta_correcta": "Administrar los recursos del hardware y software",
+    "sustento": "El sistema operativo actúa como intermediario entre el usuario y el hardware, gestionando la memoria, el procesador y los dispositivos de entrada/salida."
+  },
+  {
+    "id": 142,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿Qué componente de la computadora se encarga de almacenar temporalmente los datos de los programas que se están ejecutando?",
+    "opciones": ["Disco Duro", "Memoria RAM", "Procesador (CPU)", "Tarjeta de Video"],
+    "respuesta_correcta": "Memoria RAM",
+    "sustento": "La memoria RAM es volátil y permite el acceso rápido a la información que el procesador necesita en el momento inmediato."
+  },
+  {
+    "id": 143,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿Qué tipo de software son los programas como Word, Excel o navegadores web?",
+    "opciones": ["Software de sistema", "Software de aplicación", "Software de programación", "Firmware"],
+    "respuesta_correcta": "Software de aplicación",
+    "sustento": "El software de aplicación está diseñado para permitir al usuario realizar tareas específicas en la computadora."
+  },
+  {
+    "id": 144,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿En el ámbito de la informática, qué representa la extensión de un archivo (ej. .docx, .pdf)?",
+    "opciones": ["El tamaño del archivo", "La ubicación en el disco", "El formato y el programa asociado", "La fecha de creación"],
+    "respuesta_correcta": "El formato y el programa asociado",
+    "sustento": "Las extensiones indican al sistema operativo qué tipo de datos contiene el archivo y con qué software debe abrirse."
+  },
+  {
+    "id": 145,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿Qué función cumple la Unidad Central de Procesamiento (CPU)?",
+    "opciones": ["Almacenar archivos permanentemente", "Interpretar y ejecutar instrucciones del programa", "Mostrar imágenes en la pantalla", "Permitir la conexión a redes"],
+    "respuesta_correcta": "Interpretar y ejecutar instrucciones del programa",
+    "sustento": "La CPU es el 'cerebro' de la computadora, donde se realizan los cálculos y el control de las operaciones lógicas."
+  },
+  {
+    "id": 146,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿Qué herramienta de una hoja de cálculo (Excel) se utiliza para realizar cálculos automáticos?",
+    "opciones": ["Gráficos", "Fórmulas", "Negrita", "Celdas"],
+    "respuesta_correcta": "Fórmulas",
+    "sustento": "Las fórmulas permiten realizar operaciones aritméticas y lógicas sobre los datos introducidos en las celdas."
+  },
+  {
+    "id": 147,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿Cómo se denomina al conjunto físico de componentes que integran una computadora?",
+    "opciones": ["Software", "Hardware", "Sistema", "Periféricos"],
+    "respuesta_correcta": "Hardware",
+    "sustento": "El hardware comprende todas las partes tangibles y físicas de un sistema informático."
+  },
+  {
+    "id": 148,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿Cuál de los siguientes es un dispositivo de salida de información?",
+    "opciones": ["Teclado", "Escáner", "Monitor", "Mouse"],
+    "respuesta_correcta": "Monitor",
+    "sustento": "El monitor permite visualizar los resultados del procesamiento de datos que realiza la computadora."
+  },
+  {
+    "id": 149,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿Qué es un virus informático?",
+    "opciones": ["Un error físico del disco duro", "Un programa malicioso que se replica y altera el funcionamiento", "Un componente de limpieza del sistema", "Un cable dañado"],
+    "respuesta_correcta": "Un programa malicioso que se replica y altera el funcionamiento",
+    "sustento": "Los virus son códigos diseñados para infectar archivos y sistemas con el fin de causar daños o robo de información."
+  },
+  {
+    "id": 150,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿Qué servicio de internet permite el intercambio de mensajes y archivos entre usuarios de forma asincrónica?",
+    "opciones": ["Streaming", "Correo electrónico", "Navegación web", "Chat en vivo"],
+    "respuesta_correcta": "Correo electrónico",
+    "sustento": "El correo electrónico es una herramienta fundamental de comunicación digital para el envío de información formal y personal."
+  },
+  {
+    "id": 151,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿Qué es la 'Nube' (Cloud Computing) en términos tecnológicos?",
+    "opciones": ["Un tipo de clima", "Almacenamiento y servicios a través de servidores en internet", "Una red de cables submarinos", "Un sistema de ventilación para computadoras"],
+    "respuesta_correcta": "Almacenamiento y servicios a través de servidores en internet",
+    "sustento": "La nube permite acceder a datos y aplicaciones desde cualquier lugar con conexión, sin depender de un almacenamiento local."
+  },
+  {
+    "id": 152,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿Qué combinación de teclas se utiliza comúnmente para copiar un elemento seleccionado?",
+    "opciones": ["Ctrl + V", "Ctrl + X", "Ctrl + C", "Ctrl + Z"],
+    "respuesta_correcta": "Ctrl + C",
+    "sustento": "Es el atajo estándar en la mayoría de los sistemas operativos para copiar información al portapapeles."
+  },
+  {
+    "id": 153,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿Cuál es la función de un periférico de entrada?",
+    "opciones": ["Mostrar datos al usuario", "Ingresar información o instrucciones a la computadora", "Imprimir documentos", "Guardar archivos"],
+    "respuesta_correcta": "Ingresar información o instrucciones a la computadora",
+    "sustento": "Ejemplos de periféricos de entrada son el teclado, el ratón y el micrófono."
+  },
+  {
+    "id": 154,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿Qué significa la sigla WWW en las direcciones de internet?",
+    "opciones": ["World Wide Web", "Web Wide World", "Wireless Web World", "World Win Web"],
+    "respuesta_correcta": "World Wide Web",
+    "sustento": "Es el sistema de documentos de hipertexto interconectados y accesibles a través de internet."
+  },
+  {
+    "id": 155,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿Qué componente protege a una red privada de accesos no autorizados desde internet?",
+    "opciones": ["Antivirus", "Firewall (Cortafuegos)", "Router", "Módem"],
+    "respuesta_correcta": "Firewall (Cortafuegos)",
+    "sustento": "El firewall bloquea o permite el tráfico de red basado en reglas de seguridad predefinidas."
+  },
+  {
+    "id": 156,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿Qué es una red LAN?",
+    "opciones": ["Una red de área mundial", "Una red de área local", "Una red para teléfonos móviles", "Un tipo de conexión por satélite"],
+    "respuesta_correcta": "Una red de área local",
+    "sustento": "Las redes LAN conectan computadoras en un área geográfica pequeña, como una casa o una oficina."
+  },
+  {
+    "id": 157,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿Qué programa es el más adecuado para realizar presentaciones visuales con diapositivas?",
+    "opciones": ["Access", "PowerPoint", "Publisher", "Excel"],
+    "respuesta_correcta": "PowerPoint",
+    "sustento": "PowerPoint ofrece herramientas de diseño y animación para facilitar la exposición de temas."
+  },
+  {
+    "id": 158,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿Cuál es el propósito principal de un navegador web?",
+    "opciones": ["Editar videos", "Visualizar y navegar por sitios web en internet", "Reparar el sistema operativo", "Crear bases de datos"],
+    "respuesta_correcta": "Visualizar y navegar por sitios web en internet",
+    "sustento": "Los navegadores como Chrome o Firefox interpretan el código HTML para mostrar páginas web."
+  },
+  {
+    "id": 159,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿Qué unidad de medida se utiliza para la capacidad de almacenamiento de información?",
+    "opciones": ["Hertz", "Volt", "Byte", "Watt"],
+    "respuesta_correcta": "Byte",
+    "sustento": "El byte y sus múltiplos (KB, MB, GB, TB) representan la cantidad de datos almacenados."
+  },
+  {
+    "id": 160,
+    "categoria": "Técnica Tecnológica",
+    "pregunta": "¿Qué es el Hardware 'Plug and Play'?",
+    "opciones": ["Hardware que no necesita cables", "Dispositivos que se configuran automáticamente al conectarse", "Hardware para videojuegos", "Componentes que no se pueden desconectar"],
+    "respuesta_correcta": "Dispositivos que se configuran automáticamente al conectarse",
+    "sustento": "Esta tecnología permite que el sistema operativo reconozca el dispositivo de inmediato sin instalación manual de drivers."
+  },
+  {
+    "id": 161,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿Cómo se denomina al narrador que cuenta la historia desde afuera y conoce todos los pensamientos de los personajes?",
+    "opciones": ["Narrador protagonista", "Narrador testigo", "Narrador omnisciente", "Narrador en segunda persona"],
+    "respuesta_correcta": "Narrador omnisciente",
+    "sustento": "El narrador omnisciente posee un conocimiento total de los hechos y la psicología de los personajes."
+  },
+  {
+    "id": 162,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿Qué figura literaria consiste en atribuir cualidades humanas a objetos inanimados o animales?",
+    "opciones": ["Metáfora", "Hipérbole", "Personificación (Prosopopeya)", "Aliteración"],
+    "respuesta_correcta": "Personificación (Prosopopeya)",
+    "sustento": "Es un recurso poético que otorga vida o rasgos humanos a lo que no los tiene de forma natural."
+  },
+  {
+    "id": 163,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿Qué propiedad del texto asegura que las ideas estén relacionadas lógicamente y tengan un sentido unitario?",
+    "opciones": ["Cohesión", "Coherencia", "Adecuación", "Corrección"],
+    "respuesta_correcta": "Coherencia",
+    "sustento": "La coherencia se refiere a la estructura semántica global que hace que el texto sea comprensible."
+  },
+  {
+    "id": 164,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿Qué es la polisemia en el estudio de las palabras?",
+    "opciones": ["Palabras que suenan igual pero se escriben distinto", "Una sola palabra que posee varios significados", "Palabras con significados opuestos", "Palabras de origen extranjero"],
+    "respuesta_correcta": "Una sola palabra que posee varios significados",
+    "sustento": "La polisemia ocurre cuando un mismo significante está asociado a varios significados según el contexto."
+  },
+  {
+    "id": 165,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿Cuál es la función de los conectores en un texto?",
+    "opciones": ["Adornar la escritura", "Establecer relaciones lógicas entre oraciones y párrafos", "Sustituir a los adjetivos", "Marcar el inicio de un diálogo"],
+    "respuesta_correcta": "Establecer relaciones lógicas entre oraciones y párrafos",
+    "sustento": "Los conectores aseguran la cohesión del texto al guiar al lector en la progresión de la información."
+  },
+  {
+    "id": 166,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿Qué género literario se caracteriza por la expresión de sentimientos y el uso de la función apelativa o expresiva en verso?",
+    "opciones": ["Género épico", "Género lírico", "Género dramático", "Género didáctico"],
+    "respuesta_correcta": "Género lírico",
+    "sustento": "La lírica es el género donde predomina la subjetividad del autor y el ritmo del lenguaje."
+  },
+  {
+    "id": 167,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿Qué autor boliviano escribió la obra 'La Chaskañawi'?",
+    "opciones": ["Adela Zamudio", "Carlos Medinaceli", "Alcides Arguedas", "Augusto Céspedes"],
+    "respuesta_correcta": "Carlos Medinaceli",
+    "sustento": "Esta novela es fundamental por su análisis del mestizaje y las costumbres de la sociedad boliviana."
+  },
+  {
+    "id": 168,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿Qué figura literaria consiste en una exageración desmesurada de la realidad?",
+    "opciones": ["Símil", "Hipérbaton", "Hipérbole", "Ironía"],
+    "respuesta_correcta": "Hipérbole",
+    "sustento": "La hipérbole busca enfatizar una idea aumentando o disminuyendo excesivamente sus características."
+  },
+  {
+    "id": 169,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿Qué tipo de oración contiene dos o más verbos conjugados y varias proposiciones?",
+    "opciones": ["Oración simple", "Oración compuesta", "Oración unimembre", "Oración pasiva"],
+    "respuesta_correcta": "Oración compuesta",
+    "sustento": "Las oraciones compuestas se forman por coordinación, subordinación o yuxtaposición de proposiciones."
+  },
+  {
+    "id": 170,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿Cuál es el tema central de la obra 'Raza de Bronce' de Alcides Arguedas?",
+    "opciones": ["La vida en la ciudad", "La explotación y el sufrimiento del indígena boliviano", "La conquista española", "La independencia de Bolivia"],
+    "respuesta_correcta": "La explotación y el sufrimiento del indígena boliviano",
+    "sustento": "Es una de las obras cumbres del indigenismo, denunciando la opresión social en el Altiplano."
+  },
+  {
+    "id": 171,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿Cómo se llama la repetición de sonidos iguales o semejantes en un verso para lograr un efecto sonoro?",
+    "opciones": ["Metonimia", "Aliteración", "Elipsis", "Antítesis"],
+    "respuesta_correcta": "Aliteración",
+    "sustento": "La aliteración es un recurso fónico que busca evocar sensaciones a través de la sonoridad."
+  },
+  {
+    "id": 172,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿Qué es un diptongo?",
+    "opciones": ["La unión de dos vocales en una misma sílaba", "La separación de dos vocales en sílabas distintas", "Una palabra con dos tildes", "La repetición de una consonante"],
+    "respuesta_correcta": "La unión de dos vocales en una misma sílaba",
+    "sustento": "El diptongo se forma generalmente por la unión de una vocal abierta y una cerrada, o dos cerradas."
+  },
+  {
+    "id": 173,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿Qué tipo de texto tiene como objetivo principal convencer al receptor sobre un punto de vista?",
+    "opciones": ["Texto narrativo", "Texto descriptivo", "Texto argumentativo", "Texto expositivo"],
+    "respuesta_correcta": "Texto argumentativo",
+    "sustento": "El texto argumentativo utiliza razones y pruebas para sustentar una tesis u opinión."
+  },
+  {
+    "id": 174,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿Qué escritor boliviano es famoso por su poesía y su misticismo sobre la ciudad de La Paz?",
+    "opciones": ["Jaime Saenz", "Franz Tamayo", "Ricardo Jaimes Freyre", "Oscar Alfaro"],
+    "respuesta_correcta": "Jaime Saenz",
+    "sustento": "Saenz es reconocido por su estilo introspectivo y su profunda vinculación con el alma paceña."
+  },
+  {
+    "id": 175,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿Qué es un neologismo?",
+    "opciones": ["Una palabra muy antigua", "Una palabra de reciente creación o incorporación a la lengua", "Un error ortográfico común", "Una palabra que no tiene significado"],
+    "respuesta_correcta": "Una palabra de reciente creación o incorporación a la lengua",
+    "sustento": "Los neologismos surgen para nombrar nuevas realidades, especialmente en ciencia y tecnología."
+  },
+  {
+    "id": 176,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿Cuál es la función de la moraleja en una fábula?",
+    "opciones": ["Describir el paisaje", "Transmitir una enseñanza moral o un consejo", "Presentar a los personajes", "Finalizar la historia de forma trágica"],
+    "respuesta_correcta": "Transmitir una enseñanza moral o un consejo",
+    "sustento": "La fábula es un género didáctico donde la historia sirve para ilustrar una lección ética."
+  },
+  {
+    "id": 177,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿En qué consiste el recurso del hipérbaton?",
+    "opciones": ["Repetir una palabra al inicio de los versos", "Alterar el orden lógico de las palabras en la oración", "Omitir nexos entre las palabras", "Comparar dos elementos usando el nexo 'como'"],
+    "respuesta_correcta": "Alterar el orden lógico de las palabras en la oración",
+    "sustento": "El hipérbaton se usa frecuentemente en poesía para mantener el ritmo o enfatizar conceptos."
+  },
+  {
+    "id": 178,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿Qué es una metáfora?",
+    "opciones": ["Una comparación directa sin nexos", "Una exageración", "Un sonido que imita la realidad", "Un diálogo entre personajes"],
+    "respuesta_correcta": "Una comparación directa sin nexos",
+    "sustento": "La metáfora traslada el significado de un concepto a otro basándose en una relación de semejanza."
+  },
+  {
+    "id": 179,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿Qué autor escribió 'Juan de la Rosa', considerada una de las mejores novelas históricas de Bolivia?",
+    "opciones": ["Nataniel Aguirre", "Gabriel René Moreno", "Gaby Vallejo", "Jesús Lara"],
+    "respuesta_correcta": "Nataniel Aguirre",
+    "sustento": "La obra narra los sucesos de la independencia en Cochabamba desde una perspectiva romántica e histórica."
+  },
+  {
+    "id": 180,
+    "categoria": "Lenguaje y Literatura",
+    "pregunta": "¿Cuál es la principal característica del lenguaje literario?",
+    "opciones": ["Ser exclusivamente informativo", "Uso de un lenguaje estético y connotativo", "Evitar el uso de adjetivos", "Ser siempre breve y directo"],
+    "respuesta_correcta": "Uso de un lenguaje estético y connotativo",
+    "sustento": "El lenguaje literario busca crear belleza y sugerir múltiples significados más allá del sentido denotativo."
+  }
+
+
+    ]
+    }
+
